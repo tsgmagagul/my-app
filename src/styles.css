@@ -1,0 +1,60 @@
+
+*
+{
+    font-family: "Raleway", sans-serif;
+}
+body
+{
+    background-color:white ;
+    max-width: 800px;
+    margin: 60px auto;
+    box-shadow: 0 30px 50px rgba(65, 50, 100, 0.08);
+    border-radius: 12px;
+    padding: 28px;
+}
+input[type="search"] {
+  background-color: #F9F7FE;
+  width: 80%;
+  border: none;
+  padding: 20px;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+input[type="submit"] {
+  background-color: #885DF1;
+  color: white;
+  padding: 20px;
+  border-radius: 5px;
+  border: none;
+  font-size: 16px;
+}
+.current-weather
+{
+display: flex;
+justify-content: space-between;
+}
+.current-weather h1{
+font-weight: 900;
+font-size: 30px;
+}
+.current-weather p{
+    font-weight: 400;
+    line-height: 20px;
+    font-size: 16px;
+    color: #b9b9b9;
+}
+.temp
+{
+    font-size: 70px;
+    font-weight: bold;
+
+}
+strong
+{
+    color: red;
+}
+footer p{
+    color: #b9b9b9;
+    font-weight: 300;
+}
